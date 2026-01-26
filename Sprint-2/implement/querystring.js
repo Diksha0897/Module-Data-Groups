@@ -6,7 +6,7 @@ function parseQueryString(queryString) {
   if (queryString.length === 0) {
     return queryParams;
   }
-  for (i = 0; i < queryString.length; i++) {
+  for (let i = 0; i < queryString.length; i++) {
     if (queryString[i] === "=") {
       index = i;
       break;
